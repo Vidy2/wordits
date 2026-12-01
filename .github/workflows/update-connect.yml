@@ -2,6 +2,7 @@ name: Daily Connect Fetch
 on:
   schedule:
     - cron: '0 0 * * *'
+    - cron: '30 0 * * *'
       timezone: 'America/Los_Angeles'
   workflow_dispatch:
 
