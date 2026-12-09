@@ -2,8 +2,9 @@ name: Update Wordle
 
 on:
   schedule:
-    - cron: '5 7 * * *'
-    - cron: '47 8 * * *'
+    - cron: '0 0 * * *'
+    - cron: '30 0 * * *'
+      timezone: 'America/Los_Angeles'
 
   workflow_dispatch:
 
